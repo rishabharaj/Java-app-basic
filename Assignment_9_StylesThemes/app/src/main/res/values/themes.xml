@@ -1,0 +1,9 @@
+<resources>
+    <style name="Theme.AssignmentApp" parent="Theme.AppCompat.Light.DarkActionBar">
+    </style>
+    <style name="MyCustomTextStyle" parent="TextAppearance.AppCompat">
+        <item name="android:textSize">22sp</item>
+        <item name="android:textStyle">italic</item>
+        <item name="android:textColor">#FF5722</item>
+    </style>
+</resources>
