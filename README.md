@@ -130,7 +130,7 @@ Creating rounded button backgrounds natively with XML drawables (`res/drawable/c
 
 ## 👤 Author
 
-**Rishabh Raj**  
+**Rishabharaj**  
 - GitHub: [@rishabharaj](https://github.com/rishabharaj)
 
 ---
